@@ -1,0 +1,8 @@
+services:
+  app:
+    build: .
+    container_name: web-threads-demo
+    ports:
+      - "8080:8080"
+    environment:
+      JAVA_TOOL_OPTIONS: "-XX:MaxRAMPercentage=75"

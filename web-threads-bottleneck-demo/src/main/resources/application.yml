@@ -1,0 +1,15 @@
+server:
+  port: 8080
+  tomcat:
+    threads:
+      # deixe baixo para causar gargalo facilmente
+      max: ${TOMCAT_MAX_THREADS:20}
+      min-spare: ${TOMCAT_MIN_THREADS:5}
+    accept-count: ${TOMCAT_ACCEPT_COUNT:50}
+    connection-timeout: 2s
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics,prometheus,threaddump

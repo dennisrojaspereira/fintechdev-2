@@ -1,0 +1,6 @@
+CREATE TABLE IF NOT EXISTS pix_payments (
+  id BIGSERIAL PRIMARY KEY,
+  amount NUMERIC(18,2) NOT NULL,
+  status TEXT NOT NULL,
+  created_at TIMESTAMPTZ NOT NULL DEFAULT now()
+);

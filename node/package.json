@@ -1,0 +1,13 @@
+{
+  "name": "fintech-node",
+  "version": "1.0.0",
+  "main": "apps/payments-api/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node apps/payments-api/server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "pg": "^8.12.0"
+  }
+}
